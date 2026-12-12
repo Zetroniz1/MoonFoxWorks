@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SteamworksExecutable/SteamworksExecutable.vcxproj" Id="bc3a30f6-d786-474c-8199-96ae959847f6" />
+</Solution>
